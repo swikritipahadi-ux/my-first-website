@@ -6,3 +6,4 @@ A simple beginner-friendly multi-page website created using HTML, CSS, and JavaS
 - `contact.html`- Contact page
 **Author:** Swikriti Pahadi
 **Roll NO:**59
+  **Live Site:** https://swikritipahadi-ux.github.io/my-first-website/
